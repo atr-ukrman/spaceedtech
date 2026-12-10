@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceEdTech</title>
+<meta name="claude:search" content="Landing page for SpaceEdTech, a startup offering hands-on AI-literacy training for teachers, students and job seekers. Visitors read how the program works, who it serves and how to start a pilot. Bright sky-blue design with an illustrated rocket launch and three learning stations. A startup website or product homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident launch poster for a small education startup
+   IDEA a mission launch: learners lift off from "curious" to "confident" through three stations
+   PICTURE an illustrated rocket climbing past three orbiting stations: Build, Practice, Teach
+   COLOUR sky blue ground, deep ink, tomato accent; night is the same sky after dusk
+   TYPE Sora display + Inter text
+   LAYOUT laptop: title band over a full-width scene; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1530);--sky:light-dark(#8fd3ff,#16255a);--sky2:light-dark(#c9ecff,#22357a);--ink:light-dark(#0b1b3a,#eef4ff);--soft:light-dark(#3b4a66,#b9c6e4);--acc:#ff5a36;--card:light-dark(#f2f9ff,#132049);--line:light-dark(#d5e6f3,#2a3b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sky) 92%,transparent);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 20px Sora,sans-serif;text-decoration:none;margin-right:auto}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:500}
+nav .links a{text-decoration:none;padding:6px 0}
+nav .links a:hover{color:var(--acc)}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--ink)"/><path d="M15 6c3 3 4 7 3 11h-6c-1-4 0-8 3-11z" fill="#fff"/><path d="M12 17l-3 4 3-1zM18 17l3 4-3-1z" fill="var(--acc)"/></svg>SpaceEdTech</a>
+  <div class="links"><a href="#how">How it works</a><a href="#who">Who it's for</a><a href="#founder">Founder</a><a href="#pilot">Start a pilot</a></div>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(var(--sky),var(--sky2));padding-bottom:0}
+.hero .wrap{display:grid;gap:24px}
+.hero h1{font-size:clamp(36px,5.4vw,64px);max-width:16ch}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.scene{position:relative;height:clamp(300px,38vw,440px);margin:8px calc(-1 * max(5vw,16px)) 0}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene text{font:600 15px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sky2);stroke-width:5px}
+.rocket{animation:lift 6s ease-in-out infinite alternate}
+@keyframes lift{from{transform:translateY(10px)}to{transform:translateY(-10px)}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <h1>AI literacy people learn by building</h1>
+  <p class="lede">Learning accelerators for humans in the age of AI. SpaceEdTech turns AI literacy into hands-on learning that teachers, students and job seekers can actually use.</p>
+  <div class="cta"><a class="btn main" href="#pilot">Start a pilot</a><a class="btn" href="#how">See how it works</a></div>
+  <div class="scene" aria-label="Illustration: a rocket rising past three stations labelled Build, Practice and Teach"><svg id="scene"></svg></div>
+</div></header>
+
+<style>
+.problem .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 64px;align-items:start}
+.problem .big{font:500 clamp(20px,2vw,24px)/1.4 Sora,sans-serif}
+.problem ul{margin:0;padding:0;list-style:none;display:grid;gap:16px}
+.problem li{padding-left:28px;position:relative;color:var(--soft)}
+.problem li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+</style>
+<section class="band problem"><div class="wrap">
+  <div><h2>The gap isn't the tools. It's confidence.</h2></div>
+  <div style="display:grid;gap:20px">
+    <p class="big">New Jersey is investing heavily in AI literacy across community colleges, libraries and schools. But most AI training is either too technical or too abstract.</p>
+    <ul>
+      <li>Teachers sit through a slideshow and go back to a classroom that hasn't changed.</li>
+      <li>Adults who don't speak English as a first language are mostly left out.</li>
+      <li>What's missing are people and programs that turn AI into confident, everyday use.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--card)}
+.how .head{max-width:640px;display:grid;gap:12px;margin-bottom:40px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:12px;align-content:start}
+.step svg{width:100%;height:130px}
+.step p{color:var(--soft)}
+.num{font:700 14px Sora,sans-serif;color:var(--acc)}
+</style>
+<section class="band how" id="how"><div class="wrap">
+  <div class="head"><h2>Three parts, one program</h2><p class="lede">Built by a working classroom educator, designed so anyone can run it.</p></div>
+  <div class="steps">
+    <article class="step">
+      <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="40" y="70" width="220" height="40" rx="10" fill="var(--sky)"/><rect x="70" y="40" width="70" height="34" rx="8" fill="var(--ink)"/><circle cx="90" cy="110" r="14" fill="var(--ink)"/><circle cx="210" cy="110" r="14" fill="var(--ink)"/><rect x="160" y="30" width="80" height="44" rx="8" fill="var(--acc)"/><circle cx="185" cy="52" r="6" fill="#fff"/><circle cx="215" cy="52" r="6" fill="#fff"/></svg>
+      <span class="num">Build</span><h3>Hands-on modules</h3>
+      <p>Learners build and test small AI projects using robotics and real tasks instead of watching demos, drawing on proven FIRST Robotics teaching methods.</p>
+    </article>
+    <article class="step">
+      <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="30" y="20" width="160" height="40" rx="14" fill="var(--sky)"/><rect x="110" y="70" width="160" height="40" rx="14" fill="var(--ink)"/><rect x="48" y="36" width="90" height="8" rx="4" fill="var(--ink)"/><rect x="128" y="86" width="110" height="8" rx="4" fill="#fff"/><circle cx="250" cy="34" r="16" fill="var(--acc)"/></svg>
+      <span class="num">Practice</span><h3>An AI practice coach</h3>
+      <p>A guided assistant takes each learner through exercises at their own level and gives instructors a simple view of who's stuck.</p>
+    </article>
+    <article class="step">
+      <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="40" y="20" width="220" height="70" rx="10" fill="var(--sky)"/><rect x="60" y="38" width="100" height="8" rx="4" fill="var(--ink)"/><rect x="60" y="56" width="70" height="8" rx="4" fill="var(--ink)"/><circle cx="100" cy="112" r="12" fill="var(--ink)"/><circle cx="150" cy="112" r="12" fill="var(--acc)"/><circle cx="200" cy="112" r="12" fill="var(--ink)"/></svg>
+      <span class="num">Teach</span><h3>Train-the-trainer kits</h3>
+      <p>Everything a librarian, community college instructor or teacher needs to run a session with no technical background.</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.who .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px 64px;align-items:start}
+.aud{display:grid;gap:0;border-top:1px solid var(--line)}
+.aud div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.aud b{font-family:Sora,sans-serif}
+.aud span{color:var(--soft)}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.langs span{padding:8px 16px;border-radius:999px;background:var(--sky);font-weight:600;color:#0b1b3a}
+@media(max-width:600px){.aud div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band who" id="who"><div class="wrap">
+  <div style="display:grid;gap:16px">
+    <h2>For the places people already learn</h2>
+    <p class="lede">Multilingual from day one, aimed at immigrant and multilingual communities that mainstream programs miss.</p>
+    <div class="langs"><span>English</span><span>Русский</span><span>Oʻzbekcha</span></div>
+  </div>
+  <div class="aud">
+    <div><b>Libraries</b><span>AI literacy, job-seeker and small-business sessions a librarian can lead.</span></div>
+    <div><b>Community colleges</b><span>Workshops for students and faculty development that fit existing courses.</span></div>
+    <div><b>Schools</b><span>Teacher professional development that changes what happens in class the next day.</span></div>
+    <div><b>Workforce programs</b><span>Short, practical programs that leave job seekers able to use AI at work.</span></div>
+  </div>
+</div></section>
+
+<style>
+.diff{background:var(--ink);color:var(--bg)}
+.diff .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:center}
+.diff h2{color:var(--bg)}
+.diff p{font-size:18px;opacity:.85}
+</style>
+<section class="band diff"><div class="wrap">
+  <h2>We sell outcomes, not software</h2>
+  <p>Most AI-education startups sell software to institutions. SpaceEdTech sells people who can use AI confidently after a short program, designed by someone who has taught technology for 16+ years in five countries, not by a software team guessing at what classrooms need.</p>
+</div></section>
+
+<style>
+.founder .wrap{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:40px;align-items:center}
+.badge{aspect-ratio:1;border-radius:50%;background:var(--sky);display:grid;place-items:center;font:700 64px Sora,sans-serif;color:#0b1b3a}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+@media(max-width:600px){.founder .wrap{grid-template-columns:1fr}.badge{width:140px}}
+</style>
+<section class="band founder" id="founder"><div class="wrap">
+  <div class="badge" aria-hidden="true">PR</div>
+  <div style="display:grid;gap:12px">
+    <h2>Phillip Rustamov, founder</h2>
+    <p class="lede">K–12 technology and robotics educator with 16+ years of experience across the US, Uzbekistan, Kazakhstan, Ukraine and Pakistan. Designs and runs AI professional development for teachers and mentors New Jersey FIRST robotics teams.</p>
+    <div class="facts"><span>M.Ed. Educational Technology, Boise State</span><span>AP CS Principles certified</span><span>FTC &amp; FLL mentor</span><span>English · Russian · Uzbek</span><span>Lawrenceville, NJ</span></div>
+  </div>
+</div></section>
+
+<style>
+.pilot{background:var(--acc);color:#fff}
+.pilot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 64px;align-items:center}
+.pilot h2{color:#fff}
+.pilot p{font-size:18px}
+.pilot .btn{border-color:#fff;color:#fff}
+.pilot .btn.inv{background:#fff;color:var(--acc)}
+.mail{font-weight:600;overflow-wrap:anywhere}
+</style>
+<section class="band pilot" id="pilot"><div class="wrap">
+  <div style="display:grid;gap:12px">
+    <h2>Bring a pilot to your library, college or school</h2>
+    <p>We're running our first pilots in New Jersey: a short program, measured before and after for learner confidence and skill.</p>
+  </div>
+  <div style="display:grid;gap:14px;justify-items:start">
+    <div class="cta"><a class="btn inv" href="mailto:philliprustamov@gmail.com?subject=SpaceEdTech%20pilot">Email to start a pilot</a><button class="btn" id="copy" type="button" style="background:none;cursor:pointer;font:inherit;font-weight:600">Copy email</button></div>
+    <p class="mail">philliprustamov@gmail.com</p>
+  </div>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap"><span>© 2026 SpaceEdTech · Lawrenceville, New Jersey</span><span>Learning accelerators for humans in the age of AI</span></div></footer>
+
+<script>
+{
+const s=document.getElementById('scene');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const narrow=W<560;
+  let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  let stars='';for(let i=0;i<40;i++)stars+=`<circle cx="${(r()*W).toFixed(0)}" cy="${(r()*H*.6).toFixed(0)}" r="${(r()*1.6+.6).toFixed(1)}" fill="#fff" opacity="${(r()*.5+.3).toFixed(2)}"/>`;
+  const gy=H-46;
+  const hills=`<path d="M0 ${gy} Q ${W*.2} ${gy-60} ${W*.45} ${gy-10} T ${W} ${gy-30} V ${H} H 0Z" fill="var(--ink)" opacity=".18"/><rect x="0" y="${gy}" width="${W}" height="${H-gy}" fill="var(--ink)"/>`;
+  const rx=narrow?W*.5:W*.62,ry=gy-150;
+  const path=`M ${narrow?W*.12:W*.12} ${gy-10} C ${W*.3} ${gy-20}, ${rx-60} ${gy-60}, ${rx} ${ry+40}`;
+  const st=narrow?[[W*.18,gy-50,'Build'],[W*.36,gy-105,'Practice'],[W*.8,ry-20,'Teach']]:[[W*.22,gy-40,'Build'],[W*.4,gy-90,'Practice'],[W*.84,ry,'Teach']];
+  const stations=st.map(([x,y,t],i)=>`<g><ellipse cx="${x}" cy="${y}" rx="34" ry="11" fill="none" stroke="var(--ink)" stroke-width="2" opacity=".5"/><circle cx="${x}" cy="${y}" r="16" fill="${i==2?'var(--acc)':'var(--ink)'}"/><circle cx="${x-5}" cy="${y-5}" r="5" fill="#fff" opacity=".5"/><text x="${x}" y="${y-28}" text-anchor="middle">${t}</text></g>`).join('');
+  const rocket=`<g class="rocket"><g transform="translate(${rx} ${ry}) rotate(18)">
+    <path d="M0 -70 C 22 -45 24 0 16 30 H -16 C -24 0 -22 -45 0 -70Z" fill="#fff"/>
+    <path d="M0 -70 C 22 -45 24 0 16 30 H 4 C 10 0 10 -40 0 -70Z" fill="#d7e3f0"/>
+    <circle cx="0" cy="-22" r="10" fill="var(--sky)" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M-16 6 L -32 38 L -14 30Z M16 6 L 32 38 L 14 30Z" fill="var(--acc)"/>
+    <path d="M-10 32 Q 0 80 10 32Z" fill="var(--acc)"/><path d="M-5 32 Q 0 60 5 32Z" fill="#ffd166"/>
+  </g></g>`;
+  s.innerHTML=`${stars}${hills}<path d="${path}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".9"/>${stations}${rocket}`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+const c=document.getElementById('copy');
+c.addEventListener('click',()=>{navigator.clipboard?.writeText('philliprustamov@gmail.com').then(()=>{c.textContent='Copied';setTimeout(()=>c.textContent='Copy email',1600)}).catch(()=>{c.textContent='Copy failed';});});
+}
+</script>
+</body>
+</html>
